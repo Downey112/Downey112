@@ -13,20 +13,20 @@ I'm Luqman Hakim Syahrulnizam, a final-year Statistics student at UiTM, graduati
 
 ## I build AI that knows when to stop
 
-An AI answer is only useful if you can check it. So each of these was marked against real questions, and the misses are on the chart too.
+An AI answer is only useful if you can check it. So I marked four of my projects against real questions and filings, and the misses are on the chart too.
 
 <picture>
 <source media="(max-width: 600px)" srcset="assets/tests-narrow.svg">
 <img src="assets/tests.svg" width="100%" alt="Every test question as one dot. Bursa Filing Agent: 8 right, 3 held back, 0 wrong. Belanjawan Bot: 33 of 34, up from 27. Datasheet RAG: 20 of 30, up from 13. GAIA Agent: 17 of 20.">
 </picture>
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [**bursa-filing-agent**](https://github.com/Downey112/bursa-filing-agent) | Reads Bursa Malaysia quarterly reports and trusts a balance sheet only if it balances. It held back three: one with garbled text, one with no total line and one scan. | LangGraph, Pydantic, MCP |
-| [**belanjawan-bot**](https://github.com/Downey112/belanjawan-bot) · [try it](https://belanjawan-bot-ut48esxousutb5xbp8ehqz.streamlit.app/) | Answers questions on the 2026 and 2027 budgets with a page number, or declines. Keyword and meaning search with reranking took recall@5 from 0.794 to 0.971. | FastAPI, BM25, MiniLM, FlashRank |
-| [**semicon-datasheet-rag**](https://github.com/Downey112/semicon-datasheet-rag) · [try it](https://semicon-datasheet-rag.onrender.com/docs) | Finds answers inside chip datasheets by keeping pin and register tables whole. | FastAPI, hybrid search |
-| [**literature-review-rag**](https://github.com/Downey112/literature-review-rag) · [try it](https://luqman-literature-review-rag.streamlit.app/) | Turns research papers into a review table and deletes any statement it can't match to a word-for-word quote. | LangChain, FAISS, Streamlit |
-| [**hf-agents-course-gaia**](https://github.com/Downey112/hf-agents-course-gaia) | Searches, reads and listens its way through 20 GAIA level-1 questions. Scored 85%. | smolagents, Gemini |
+| Project | What it does |
+| :-- | :-- |
+| [**bursa-filing-agent**](https://github.com/Downey112/bursa-filing-agent) | Reads Bursa Malaysia quarterly reports and trusts a balance sheet only if it balances. It held back three: one with garbled text, one with no total line and one scan. *LangGraph, Pydantic, MCP* |
+| [**belanjawan-bot**](https://github.com/Downey112/belanjawan-bot) · [try it](https://belanjawan-bot-ut48esxousutb5xbp8ehqz.streamlit.app/) | Answers questions on the 2026 and 2027 budgets with a page number, or declines. Keyword and meaning search with reranking took recall@5 from 0.794 to 0.971. *FastAPI, BM25, MiniLM, FlashRank* |
+| [**semicon-datasheet-rag**](https://github.com/Downey112/semicon-datasheet-rag) · [try it](https://semicon-datasheet-rag.onrender.com/docs) | Finds answers inside chip datasheets by keeping pin and register tables whole. *FastAPI, hybrid search* |
+| [**hf-agents-course-gaia**](https://github.com/Downey112/hf-agents-course-gaia) | Searches, reads and listens its way through 20 GAIA level-1 questions. Scored 85%. *smolagents, Gemini* |
+| [**literature-review-rag**](https://github.com/Downey112/literature-review-rag) · [try it](https://luqman-literature-review-rag.streamlit.app/) | Turns research papers into a review table and deletes any statement it can't match to a word-for-word quote. *LangChain, FAISS, Streamlit* |
 
 ## Half of graduates, but not half of every field
 
